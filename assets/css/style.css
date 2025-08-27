@@ -78,7 +78,14 @@ td {
     letter-spacing: 0px;
     color: rgba(30, 14, 98, 1);
 }
-@media (max-width:576px){
+.table-box{
+    overflow: auto;
+}
+.border-radius{
+    border-radius: 5px;
+}
+
+ @media (max-width:576px){
     table,tr,td,th{
      padding: 10px;
     } 
@@ -99,4 +106,4 @@ td {
     .heading{
      font-size: 20px;
     } 
-}
+} 
